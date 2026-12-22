@@ -17,9 +17,25 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n^2)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-22 20:43:27
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def printPattern(self, n):
+        # code here 
+        for i in range(1,n+1):
+            for k in range(1,i+1):
+                print('* ',end='')
+            print()
+```
+
+#### Solution 2 (Python)
 
 - **Submitted:** 2026-12-19 21:59:08
 - **Status:** Correct
@@ -35,4 +51,4 @@ class Solution:
             print()
 ```
 
-*Generated on: 19/12/2026, 21:59:27*
+*Generated on: 22/12/2026, 20:43:47*
