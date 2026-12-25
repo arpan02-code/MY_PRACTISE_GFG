@@ -4,7 +4,7 @@ The problem can be found at the following link: [Question Link](https://www.geek
 
 ### Problem Description
 
-**Task:** Given an integer n, compute the sum of all natural numbers from 1 to n (inclusive). If n is 0, the sum should be 0.Examples:Input: n = 6
+**Task:** Given an integer n, compute the sum of all natural numbers from 1 to n (inclusive).Examples:Input: n = 6
 
 #### Examples
 
@@ -12,18 +12,48 @@ The problem can be found at the following link: [Question Link](https://www.geek
 
 - **Output:**
 ```text
-0
+10
 ```
-- **Explanation:** Since n is 0, the sum is 0.
+- **Explanation:** The sum of natural numbers up to 4 is: 1 + 2 + 3 + 4 = 10.
 
 ### Time and Auxiliary Space Complexity
 
 - **Expected Time Complexity:** O(1)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (3)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-25 19:03:31
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+n = int(input())
+s=0
+
+for i in range(1,n+1): 
+    s+=i
+print(s)
+```
+
+#### Solution 2 (Python)
+
+- **Submitted:** 2026-12-25 19:03:01
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+n = int(input())
+s=0
+
+for i in range(1,n+1): 
+    s+=i
+print(s)
+```
+
+#### Solution 3 (Python)
 
 - **Submitted:** 2026-11-26 21:36:55
 - **Status:** Correct
@@ -41,4 +71,4 @@ n = int(input())
 print(solve(n))
 ```
 
-*Generated on: 26/11/2026, 21:37:16*
+*Generated on: 25/12/2026, 19:03:53*
