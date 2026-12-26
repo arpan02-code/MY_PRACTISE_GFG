@@ -21,11 +21,11 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** sqrt(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (2)
+### Accepted Solutions (3)
 
 #### Solution 1 (Python)
 
-- **Submitted:** 2026-12-24 20:59:38
+- **Submitted:** 2026-12-26 22:18:32
 - **Status:** Correct
 - **Marks:** 0
 
@@ -39,6 +39,20 @@ class Solution:
 
 #### Solution 2 (Python)
 
+- **Submitted:** 2026-12-24 20:59:38
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+import math
+
+class Solution:
+    def countSquares(self, n):
+        return math.isqrt(n - 1)
+```
+
+#### Solution 3 (Python)
+
 - **Submitted:** 2026-12-23 21:41:29
 - **Status:** Correct
 - **Marks:** 1
@@ -51,4 +65,4 @@ class Solution:
         return math.isqrt(n - 1)
 ```
 
-*Generated on: 24/12/2026, 20:59:59*
+*Generated on: 26/12/2026, 22:18:54*
